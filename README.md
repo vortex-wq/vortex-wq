@@ -1,7 +1,5 @@
 Hi!
 
-International Relations
-
 - ML in finance, economics and entertainment fields
 - Primary tech stack: Python, C++, Javascript, React, Typescript, C
 - Open-source contributions done to: SymPy, C++(LibreOffice), K8s
